@@ -1,0 +1,716 @@
+{
+    "middlesex": {
+      "groundfloor": {
+        "room1": {
+          "room_number": "6",
+          "room_type": "classroom"
+        },
+        "room2": {
+          "room_number": "8",
+          "room_type": "room"
+        },
+        "room3": {
+          "room_number": "10",
+          "room_type": "room"
+        },
+        "room4": {
+          "room_number": "11",
+          "room_type": "room"
+        },
+        "room5": {
+          "room_number": "12",
+          "room_type": "room"
+        },
+        "room6": {
+          "room_number": "13",
+          "room_type": "room"
+        },
+        "room7": {
+          "room_number": "14",
+          "room_type": "room"
+        },
+        "room8": {
+          "room_number": "15A",
+          "room_type": "room"
+        },
+        "room9": {
+          "room_number": "15B",
+          "room_type": "room"
+        },
+        "room10": {
+          "room_number": "16A",
+          "room_type": "room"
+        },
+        "room11": {
+          "room_number": "16B",
+          "room_type": "room"
+        },
+        "room12": {
+          "room_number": "17",
+          "room_type": "classroom"
+        },
+        "room13": {
+          "room_number": "18A",
+          "room_type": "kitchen"
+        },
+        "room14": {
+          "room_number": "18",
+          "room_type": "servery"
+        },
+        "room15": {
+          "room_number": "19",
+          "room_type": "grad club"
+        },
+        "room16": {
+          "room_number": "21",
+          "room_type": "office"
+        },
+        "room17": {
+          "room_number": "22",
+          "room_type": "office"
+        },
+        "room18": {
+          "room_number": "23",
+          "room_type": "office"
+        },
+        "room19": {
+          "room_number": "24",
+          "room_type": "office"
+        },
+        "room20": {
+          "room_number": "25",
+          "room_type": "office"
+        },
+        "room21": {
+          "room_number": "26",
+          "room_type": "office"
+        },
+        "room22": {
+          "room_number": "27",
+          "room_type": "office"
+        },
+        "room23": {
+          "room_number": "30",
+          "room_type": "office"
+        },
+        "room24": {
+          "room_number": "31",
+          "room_type": "office"
+        },
+        "room25": {
+          "room_number": "32",
+          "room_type": "office"
+        },
+        "room26": {
+          "room_number": "32",
+          "room_type": "room"
+        }
+      },
+      "floor2": {
+        "room1": {
+          "room_number": "100",
+          "room_type": "men's washroom"
+        },
+        "room2": {
+          "room_number": "101",
+          "room_type": "mech shaft"
+        },
+        "room3": {
+          "room_number": "102",
+          "room_type": "room"
+        },
+        "room4": {
+          "room_number": "102A",
+          "room_type": "room"
+        },
+        "room5": {
+          "room_number": "103",
+          "room_type": "room"
+        },
+        "room6": {
+          "room_number": "103A",
+          "room_type": "room"
+        },
+        "room7": {
+          "room_number": "103B",
+          "room_type": "room"
+        },
+        "room8": {
+          "room_number": "103C",
+          "room_type": "room"
+        },
+        "room9": {
+          "room_number": "103D",
+          "room_type": "room"
+        },
+        "room10": {
+          "room_number": "103E",
+          "room_type": "room"
+        },
+        "room11": {
+          "room_number": "103F",
+          "room_type": "room"
+        },
+        "room12": {
+          "room_number": "103G",
+          "room_type": "classroom"
+        },
+        "room13": {
+          "room_number": "103H",
+          "room_type": "room"
+        },
+        "room14": {
+          "room_number": "104",
+          "room_type": "room"
+        },
+        "room15": {
+          "room_number": "105",
+          "room_type": "classroom"
+        },
+        "room16": {
+          "room_number": "105A",
+          "room_type": "room"
+        },
+        "room17": {
+          "room_number": "105B",
+          "room_type": "classroom"
+        },
+        "room18": {
+          "room_number": "105",
+          "room_type": "room"
+        },
+        "room19": {
+          "room_number": "106",
+          "room_type": "room"
+        },
+        "room20": {
+          "room_number": "107",
+          "room_type": "room"
+        },
+        "room21": {
+          "room_number": "109",
+          "room_type": "room"
+        },
+        "room22": {
+          "room_number": "109A",
+          "room_type": "room"
+        },
+        "room23": {
+          "room_number": "110",
+          "room_type": "classroom"
+        },
+        "room24": {
+          "room_number": "112",
+          "room_type": "room"
+        },
+        "room26": {
+          "room_number": "113",
+          "room_type": "room"
+        },
+        "room27": {
+          "room_number": "114",
+          "room_type": "room"
+        },
+        "room28": {
+          "room_number": "116",
+          "room_type": "room"
+        },
+        "room29": {
+          "room_number": "117",
+          "room_type": "room"
+        },
+        "room30": {
+          "room_number": "118",
+          "room_type": "room"
+        },
+        "room31": {
+          "room_number": "119",
+          "room_type": "room"
+        },
+        "room32": {
+          "room_number": "120",
+          "room_type": "room"
+        },
+        "room33": {
+          "room_number": "121",
+          "room_type": "room"
+        },
+        "room34": {
+          "room_number": "122",
+          "room_type": "room"
+        },
+        "room35": {
+          "room_number": "123",
+          "room_type": "room"
+        },
+        "room36": {
+          "room_number": "124",
+          "room_type": "room"
+        },
+        "room37": {
+          "room_number": "125",
+          "room_type": "room"
+        },
+        "room38": {
+          "room_number": "126",
+          "room_type": "room"
+        },
+        "room39": {
+          "room_number": "126A",
+          "room_type": "room"
+        },
+        "room40": {
+          "room_number": "127",
+          "room_type": "room"
+        },
+        "room41": {
+          "room_number": "128",
+          "room_type": "room"
+        },
+        "room42": {
+          "room_number": "129",
+          "room_type": "room"
+        },
+        "room43": {
+          "room_number": "130",
+          "room_type": "room"
+        },
+        "room44": {
+          "room_number": "131",
+          "room_type": "room"
+        },
+        "room45": {
+          "room_number": "132",
+          "room_type": "room"
+        },
+        "room46": {
+          "room_number": "133",
+          "room_type": "room"
+        },
+        "room47": {
+          "room_number": "134",
+          "room_type": "room"
+        },
+        "room48": {
+          "room_number": "135",
+          "room_type": "room"
+        },
+        "room49": {
+          "room_number": "136",
+          "room_type": "room"
+        },
+        "room50": {
+          "room_number": "137",
+          "room_type": "room"
+        },
+        "room51": {
+          "room_number": "138",
+          "room_type": "room"
+        },
+        "room52": {
+          "room_number": "139",
+          "room_type": "women's washroom"
+        }
+      },
+      "floor3": {
+        "room1": {
+          "room_number": "201",
+          "room_type": "room"
+        },
+        "room2": {
+          "room_number": "202",
+          "room_type": "room"
+        },
+        "room3": {
+          "room_number": "203",
+          "room_type": "room"
+        },
+        "room4": {
+          "room_number": "204",
+          "room_type": "classroom"
+        },
+        "room5": {
+          "room_number": "205",
+          "room_type": "women's washroom"
+        },
+        "room6": {
+          "room_number": "209",
+          "room_type": "room"
+        },
+        "room7": {
+          "room_number": "210",
+          "room_type": "room"
+        },
+        "room8": {
+          "room_number": "213",
+          "room_type": "room"
+        },
+        "room9": {
+          "room_number": "214",
+          "room_type": "room"
+        },
+        "room10": {
+          "room_number": "215",
+          "room_type": "room"
+        },
+        "room11": {
+          "room_number": "215A",
+          "room_type": "room"
+        },
+        "room12": {
+          "room_number": "218",
+          "room_type": "room"
+        },
+        "room13": {
+          "room_number": "220",
+          "room_type": "room"
+        },
+        "room14": {
+          "room_number": "222",
+          "room_type": "room"
+        },
+        "room15": {
+          "room_number": "230",
+          "room_type": "room"
+        },
+        "room16": {
+          "room_number": "235",
+          "room_type": "room"
+        },
+        "room17": {
+          "room_number": "239",
+          "room_type": "room"
+        },
+        "room18": {
+          "room_number": "240",
+          "room_type": "room"
+        },
+        "room19": {
+          "room_number": "240A",
+          "room_type": "room"
+        },
+        "room20": {
+          "room_number": "245",
+          "room_type": "room"
+        },
+        "room21": {
+          "room_number": "246",
+          "room_type": "room"
+        },
+        "room22": {
+          "room_number": "247",
+          "room_type": "room"
+        },
+        "room23": {
+          "room_number": "248",
+          "room_type": "room"
+        },
+        "room24": {
+          "room_number": "249",
+          "room_type": "room"
+        },
+        "room26": {
+          "room_number": "250",
+          "room_type": "room"
+        },
+        "room27": {
+          "room_number": "252",
+          "room_type": "room"
+        },
+        "room28": {
+          "room_number": "253",
+          "room_type": "room"
+        },
+        "room29": {
+          "room_number": "254",
+          "room_type": "room"
+        },
+        "room30": {
+          "room_number": "254A",
+          "room_type": "room"
+        },
+        "room31": {
+          "room_number": "255",
+          "room_type": "room"
+        },
+        "room32": {
+          "room_number": "255A",
+          "room_type": "room"
+        },
+        "room33": {
+          "room_number": "255B",
+          "room_type": "room"
+        },
+        "room34": {
+          "room_number": "255C",
+          "room_type": "room"
+        },
+        "room35": {
+          "room_number": "255D",
+          "room_type": "room"
+        },
+        "room36": {
+          "room_number": "255E",
+          "room_type": "room"
+        },
+        "room37": {
+          "room_number": "258",
+          "room_type": "room"
+        },
+        "room38": {
+          "room_number": "259",
+          "room_type": "room"
+        },
+        "room39": {
+          "room_number": "260",
+          "room_type": "room"
+        },
+        "room40": {
+          "room_number": "264",
+          "room_type": "room"
+        },
+        "room41": {
+          "room_number": "265",
+          "room_type": "room"
+        },
+        "room42": {
+          "room_number": "266",
+          "room_type": "room"
+        },
+        "room43": {
+          "room_number": "267",
+          "room_type": "room"
+        },
+        "room44": {
+          "room_number": "268",
+          "room_type": "room"
+        },
+        "room45": {
+          "room_number": "269",
+          "room_type": "room"
+        },
+        "room46": {
+          "room_number": "270",
+          "room_type": "room"
+        },
+        "room47": {
+          "room_number": "271",
+          "room_type": "room"
+        },
+        "room48": {
+          "room_number": "271",
+          "room_type": "room"
+        },
+        "room49": {
+          "room_number": "275A",
+          "room_type": "room"
+        },
+        "room50": {
+          "room_number": "275B",
+          "room_type": "room"
+        },
+        "room51": {
+          "room_number": "275C",
+          "room_type": "room"
+        },
+        "room52": {
+          "room_number": "275D",
+          "room_type": "room"
+        },
+        "room53": {
+          "room_number": "271",
+          "room_type": "room"
+        },
+        "room54": {
+          "room_number": "275A",
+          "room_type": "room"
+        },
+        "room55": {
+          "room_number": "275B",
+          "room_type": "room"
+        },
+        "room56": {
+          "room_number": "275C",
+          "room_type": "room"
+        },
+        "room57": {
+          "room_number": "275D",
+          "room_type": "room"
+        },
+        "room58": {
+          "room_number": "275E",
+          "room_type": "room"
+        },
+        "room59": {
+          "room_number": "275F",
+          "room_type": "room"
+        },
+        "room60": {
+          "room_number": "275G",
+          "room_type": "room"
+        },
+        "room61": {
+          "room_number": "275H",
+          "room_type": "room"
+        },
+        "room62": {
+          "room_number": "275J",
+          "room_type": "room"
+        },
+        "room63": {
+          "room_number": "275K",
+          "room_type": "room"
+        },
+        "room64": {
+          "room_number": "275L",
+          "room_type": "room"
+        },
+        "room65": {
+          "room_number": "275M",
+          "room_type": "room"
+        },
+        "room66": {
+          "room_number": "278",
+          "room_type": "universal washroom"
+        },
+        "room67": {
+          "room_number": "280",
+          "room_type": "room"
+        },
+        "room68": {
+          "room_number": "281",
+          "room_type": "room"
+        },
+        "room69": {
+          "room_number": "282",
+          "room_type": "room"
+        },
+        "room70": {
+          "room_number": "283",
+          "room_type": "universal washroom"
+        },
+        "room71": {
+          "room_number": "284",
+          "room_type": "room"
+        },
+        "room72": {
+          "room_number": "285",
+          "room_type": "room"
+        },
+        "room73": {
+          "room_number": "286",
+          "room_type": "room"
+        }
+      },
+      "floor4": {
+        "room1": {
+          "room_number": "301",
+          "room_type": "room"
+        },
+        "room2": {
+          "room_number": "302",
+          "room_type": "room"
+        }
+      },
+      "floor5": {
+        "room1": {
+          "room_number": "401",
+          "room_type": "room"
+        },
+        "room2": {
+          "room_number": "402",
+          "room_type": "room"
+        }
+    }
+  }, "alumni hall": {
+        "groundfloor": {
+          "room1": {
+            "room_number": "19",
+            "room_type": "room"
+          }, 
+          "room2": {
+            "room_number": "20",
+            "room_type": "room"
+          },
+          "room3": {
+            "room_number": "21",
+            "room_type": "room"
+          },
+          "room4": {
+            "room_number": "22",
+            "room_type": "room"
+          },
+          "room5": {
+            "room_number": "23",
+            "room_type": "room"
+          },"room6": {
+            "room_number": "24",
+            "room_type": "room"
+          }
+        }, "floor1": {
+          "room1": {
+            "room_number": "115",
+            "room_type": "room"
+          },"room2": {
+            "room_number": "116",
+            "room_type": "room"
+          }
+        }, "floor2": {
+          "room1": {
+            "room_number": "201",
+            "room_type": "stage"
+          }
+      }
+}, "Visual Arts Centre": {
+      "floor1": {
+        "room1": {
+          "room_number": "106",
+          "room_type": "room"
+        }, 
+        "room2": {
+          "room_number": "107",
+          "room_type": "room"
+        },
+        "room3": {
+          "room_number": "108",
+          "room_type": "room"
+        },
+        "room4": {
+          "room_number": "109",
+          "room_type": "room"
+        },
+        "room5": {
+          "room_number": "110",
+          "room_type": "room"
+        },"room6": {
+          "room_number": "128A",
+          "room_type": "Acessible Washroom"
+        }
+      }, "floor2" :{
+        "room1": {
+          "room_number": "202",
+          "room_type": "Women's washroom"
+        }, 
+        "room2": {
+          "room_number": "204",
+          "room_type": "Men's washroom"
+        },
+        "room3": {
+          "room_number": "218",
+          "room_type": "room"
+        },
+        "room4": {
+          "room_number": "219",
+          "room_type": "room"
+        },
+        "room5": {
+          "room_number": "220",
+          "room_type": "room"
+        },
+        "room6": {
+          "room_number": "221",
+          "room_type": "room"
+        }
+      }
+  }
+}
