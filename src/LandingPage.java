@@ -86,11 +86,16 @@ public class LandingPage extends javax.swing.JFrame {
         });
 
         buildingName2.setFont(new java.awt.Font("Helvetica Neue", 1, 63)); // NOI18N
-        String API_KEY = "de2678cc5faa4386c6957f39112882c9";
+        // OpenWeatherMap api key, read from the environment so it is never committed
+        // to the repo. Set it before running: export OPENWEATHER_API_KEY=...
+        String API_KEY = System.getenv("OPENWEATHER_API_KEY");
         // declare Westrern University's latidude and longitude
         double lat = 43.00, lon = -81.27;
 
-        try {
+        if (API_KEY == null || API_KEY.isEmpty()) {
+            // no key set: skip the weather request, the app still works without it
+            buildingName2.setText("Select a Building");
+        } else try {
             URL apiUrl = new URL("https://api.openweathermap.org/data/2.5/weather?lat=" + lat + "&lon=" + lon + "&appid=" + API_KEY);
             HttpURLConnection connection = (HttpURLConnection) apiUrl.openConnection();
             // get response header
