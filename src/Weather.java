@@ -8,8 +8,9 @@ import java.io.*;
  * Weather API Handler class
  */
 public class Weather {
-    // api key
-    private static final String API_KEY = "de2678cc5faa4386c6957f39112882c9";
+    // OpenWeatherMap api key, read from the environment so it is never committed
+    // to the repo. Set it before running: export OPENWEATHER_API_KEY=...
+    private static final String API_KEY = System.getenv("OPENWEATHER_API_KEY");
     // date, weather, and description private variables
     private String date, weather, weatherDesc;
     // temperatuere private variable
@@ -24,6 +25,11 @@ public class Weather {
         LocalDateTime curDate = LocalDateTime.now();
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
         this.date = curDate.format(formatter);
+
+        // no key set: skip the weather request instead of sending a bad one
+        if (API_KEY == null || API_KEY.isEmpty()) {
+            return;
+        }
 
         // declare Westrern University's latidude and longitude
         double lat = 43.00, lon = -81.27;
